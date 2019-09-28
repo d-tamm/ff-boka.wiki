@@ -1,7 +1,7 @@
-# Användarkonto
+## Användarkonto
 Knyts till aktivitetshanteraren, där även information om LA-tillhörighet och tilldelade roller finns. Autentiseringen sker mot aktivitetshanterarens API. 
 
-# Behörighetsnivåer
+## Behörighetsnivåer
 Tilldelas helst via aktivitetshanterarens roll-system.
 * Admin Resursbokning - Riks
   - Behövs det?
@@ -12,3 +12,14 @@ Tilldelas helst via aktivitetshanterarens roll-system.
 * Folk som får boka enligt ovan
 
 Artiklar (tält, kanoter, etc) läggs upp av behörig användare i respektive lokalavdelning och knyts därmed till en lokalavdelning. Kan vara lämpligt att ordna artiklarna i kategorier för enklare bokning.
+
+## Färger, utseende
+Den [grafiska profilen](https://www.friluftsframjandet.se/mina-sidor/verktyg--materialbank/marknadsforing/farger/) nämner följande färger:
+* 407EC9 Blå 
+* 00A49D Turkos
+* 75B22A Grön
+* FBD600 Gul
+* DC0063 Rosa
+* D0BA8A Beige
+* E84F1C Orange
+* 54544A Grå
