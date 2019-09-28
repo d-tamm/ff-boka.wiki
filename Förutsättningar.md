@@ -3,7 +3,7 @@ Knyts till aktivitetshanteraren. Autentiseringen sker mot aktivitetshanterarens 
 
 # Behörighetsnivåer
 * admin
-* LA-admin
+* la_admin (admin på LA-nivå)
 * user (ledare)
 
 Artiklar (tält, kanoter, etc) läggs upp av behörig användare i respektive lokalavdelning (”LA-admin”) och knyts till en lokalavdelning. Kan vara lämpligt att ordna artiklarna i kategorier för enklare bokning.
