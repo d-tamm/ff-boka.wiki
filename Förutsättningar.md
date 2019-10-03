@@ -15,7 +15,6 @@ Artiklar (tält, kanoter, etc) läggs upp av behörig användare i respektive lo
 
 ## Färger, utseende
 Den [grafiska profilen](https://www.friluftsframjandet.se/mina-sidor/verktyg--materialbank/marknadsforing/farger/) nämner följande färger:
-![färger](https://www.friluftsframjandet.se/globalassets/4.-dokumentbank/marknadsforing-och-kommunikation/ovrigt/accentfarger600px.jpg)
 * 407EC9 Blå
 * 00A49D Turkos
 * 75B22A Grön
