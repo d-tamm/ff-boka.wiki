@@ -1,0 +1,1 @@
+Här dokumenteras strukturen av databasen.
