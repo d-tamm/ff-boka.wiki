@@ -7,7 +7,10 @@ Några LA (t.ex. Ljungkile) har tidigare utvecklat egna bokningssystem som är s
 
 Det finns även en del befintliga system som har utvecklats inom delningsekonomin, men inget system är känt som väl passar behoven inom FF (språk, funktionalitet etc).
 
-## Upplägg
-Vi vill utveckla ett smidigare bokningssystem, där ett flertal utrustningsartiklar på ett snabbt och enkelt, men samtidigt flexibelt sätt kan bokas. För bäst resultat och bra livslängd ligger koden på Github som underlättar samarbete mellan olika intresserade lokalavdelningar och även möjliggör versionskontroll. Systemet utvecklas som öppen källkod under GPL-licensen och kan därmed komma till nytta även på annat håll.
+## Mål
+Vi vill utveckla ett smidigt bokningssystem, där ett flertal utrustningsartiklar kan bokas på ett snabbt och enkelt, men samtidigt flexibelt sätt. Systemet ska kunna användas av alla lokalavdelningar, och varje lokalavdelning ska kunna administrera sig själv. Behörighet för att boka kan sättas för externa, medlemmar etc.
+
+## Plattform
+För bäst resultat och bra livslängd ligger koden på Github som underlättar samarbete mellan olika intresserade lokalavdelningar och även möjliggör versionskontroll. Systemet utvecklas som öppen källkod under GPL-licensen och kan därmed komma till nytta även på annat håll.
 
 Systemet programmeras i PHP med MariaDB-databas som backend. På sikt är det tänkt att lägga det färdiga systemet på en underdomän till friluftsframjandet.se, t.ex. boka.friluftsframjandet.se. En grundläggande koppling görs till aktivitetshanterarens API för att kunna använda befintliga inloggningar roller (se [Förutsättningar](../Förutsättningar)).
