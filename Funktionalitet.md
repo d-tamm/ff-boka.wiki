@@ -1,20 +1,18 @@
-# Gränssnitt
-Programmeras i första hand för mobilskärm (JQuery mobile). Färger från FF:s grafiska profil (kan lätt anpassas med JQuery Mobiles Theme roller).
+# Koppling till aktivitetshanteraren
+Aktivitetshanteraren har listor på alla lokalavdelningar, medlemmar och uppdrag. Det är information som är användbar i bokningssystemet. Kopplingen till aktivitetshanterarens API är readonly och begränsas så att ingen persondata lämnas ut. Informationen om möjliga uppdrag och listan med lokalavdelningarna hämtas med jämna mellanrum via cron.php.
+
+## Inloggning
+Vid inloggning skickas medlemsnummer och lösenord till API:et för att verifiera lösenordet. Persondata (namn, kontaktuppgifter) hämtas inte, utan måste läggas in i resursbokningen av användaren. Tilldelade uppdrag kan däremot hämtas från API:et.
 
 # Behörigheter
-Implementeras genom en databas-tabell som länkar roller från aktivitetshanteraren till lokalavdelningar.
-
-## Super-admin
-* Definieras i databasen som admin-roller där sectionID sätts till NULL.
-* Tilldelar roller som ger admin-behörighet på respektive lokalavdelning
+Behörigheter baseras på uppdrag på lokalavdelningsnivå tilldelade i aktivitetshanteraren.
 
 ## LA-admin
-* Skapar kategorier i lokalavdelningen
-* Tilldelar behörigheter i kategorierna (user, admin)
+* I config.php definieras några uppdrag på respektive lokalavdelning som alltid ger LA-admin-behörighet (förslagsvis Ordförande och Viceordförande).
+* LA-admin kan lägga till ytterligare uppdrag som ska ge LA-admin-behörighet (sparas i databasen)
+* LA-admin skapar kategorier i lokalavdelningen
+* LA-admin tilldelar behörigheter per kategori för att boka (extern, valfri medlem, lokal medlem, medlem med uppdrag). Till varje grupp ställs in hur länge i förväg bokningen kan göras.
 * Kan ändra bokningar.
-
-## Kategori-admin
-* Kan lägga upp och ändra poster i tilldelad kategori.
 
 # Bokning
 Bokningar delas upp i delar, där varje del har varsin start- och sluttid, så att en bokning kan t.ex. innehålla en stuga (några dagar) och kanothyra (t.ex. några timmar).
