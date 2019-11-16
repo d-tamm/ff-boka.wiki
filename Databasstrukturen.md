@@ -2,7 +2,7 @@ All information (även bilder) sparas i en MariaDB-databas.
 Alla tabeller och fält ska ha engelska namn. I namn som består av flera ord används understreck _ för att skilja på orden, t.ex. ass_name (assignment name, uppdragsnamn). Undantag: "ID" hängs direkt på huvudnamnet, t.ex. typeID.
 
 # Översikt
-![Databasens struktur](https://raw.githubusercontent.com/d-tamm/ff-boka/master/resources/db-structure.PNG)
+![Databasens struktur](https://raw.githubusercontent.com/d-tamm/ff-boka/master/resources/db-structure.png)
 
 # assignments
 Lista på möjliga uppdrag som hämtas från API och uppdateras regelbundet via cron.
