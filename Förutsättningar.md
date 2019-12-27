@@ -1,11 +1,20 @@
 ## Användarkonton och behörigheter
-Aktivitetshanteraren på friluftsframjandet.se har redan ett bra system för att hantera "roller" (behörigheter) som vi även kan använda för resursbokningen. Rollerna hanteras helt i aktivitetshanteraren. Resursbokningen behöver bara läsa rollerna från aktivitetshanterarens API. Dokumentation på API:et finns i resources-mappen. Genom API:et får vi även information om LA-tillhörighet, samt kan hantera autentiseringen. 
+Aktivitetshanteraren på friluftsframjandet.se har ett system för att hantera "roller" (behörigheter). Dessa roller lämpar sig dock inte direkt för att tilldela behörigheter i ett resursbokningssystem, t.ex. vill man kanske att någon/några av kajakledarna ska administrera en LA:s kajakbokningar, men inte alla medlemmar med kajakledar-rollen. Därför används rollerna från aktivitetshanteraren bara för att ge super-admin-behörighet åt ordföranden och vice-ordföranden, så att dessa kan logga in i systemet utan att någon central administration behövs. Sedan kan de tilldela önskade admin-roller i resursbokningen på personlig basis.
 
-I bokningssystemet definieras vilka roller som ger super-admin-behörighet. Super-admin definierar vilka roller från aktivitetshanteraren som ska ha admin-behörighet på lokalavdelningsnivå (LA-admin).
+På LA-nivå kan LA-admin-rollen tilldelas enskilda medlemmar. Personer med LA-admin-behörighet kan tilldela LA-admin-behörighet och har tillgång till alla funktioner.
 
-LA-admin lägger upp kategorier för utrustning som ska finnas i lokalavdelningen. LA-admin definierar behörigheter till varje kategori baserat på roll-systemet:
-* user: kan boka utrustning (Utöver rollerna från aktivitetshanteraren ska det även gå att tilldela user-behörighet för allmänheten.)
-* admin: kan lägga upp utrustning i kategorin
+På kategorinivå tilldelas behörigheter på olika nivåer:
+* Ingen åtkomst
+* Läsåtkomst (ser resurser och kan lägga förfrågningar, men inte se upptaget-information)
+* Förboka (ser resurser och kan lägga förfrågningar, kan se upptaget-information)
+* Boka själv (ser resurser och kan lägga egna bokningar)
+* Bekräfta (kan bekräfta förfrågningar och ändra andras bokningar)
+* kategoriadmin (full tillgång till resurserna i kategorin)
+
+Behörighet kan tilldelas på personbasis (medlemsnummer) samt för följande tre grupper:
+* lokala medlemmar
+* alla medlemmar
+* alla (även icke-medlemmar)
 
 ## Färger, utseende
 Den [grafiska profilen](https://www.friluftsframjandet.se/mina-sidor/verktyg--materialbank/marknadsforing/farger/) nämner följande färger:
